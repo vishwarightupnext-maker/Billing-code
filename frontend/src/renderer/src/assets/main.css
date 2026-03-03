@@ -1,0 +1,26 @@
+.stat-card {
+  background-color: #1e1e2f;
+  color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  padding: 12px 16px;
+}
+
+.stat-card-title {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* For dark theme menu only */
+.ant-layout-sider-dark .ant-menu-dark .ant-menu-item-selected {
+  background-color: #3c56de !important;
+  color: #fff !important;
+}
+
+.ant-layout-sider-dark .ant-menu-dark .ant-menu-item-selected:hover {
+  background-color: #3c56de !important;
+  color: #fff !important;
+}
